@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Game2048" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/grid_background</item>
+        <item name="colorPrimaryVariant">@color/grid_background</item>
+        <item name="colorOnPrimary">@color/text_light</item>
+        <item name="colorSecondary">@color/button_background</item>
+        <item name="colorSecondaryVariant">@color/button_background</item>
+        <item name="colorOnSecondary">@color/text_light</item>
+        <item name="android:statusBarColor">@color/grid_background</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

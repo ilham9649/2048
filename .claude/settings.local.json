@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradle:*)",
+      "Bash(chmod:*)",
+      "Bash(java:*)",
+      "Bash(apt list:*)",
+      "Bash(apt-cache search:*)",
+      "Bash(sudo apt:*)",
+      "Bash(sudo apt install:*)"
+    ]
+  }
+}
